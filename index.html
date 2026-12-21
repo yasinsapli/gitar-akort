@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gitar Akort</title>
+  <meta name="description" content="Mikrofonla çalışan basit gitar akort uygulaması">
+  <meta name="theme-color" content="#121419">
+  <meta name="apple-mobile-web-app-title" content="Gitar Akort">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-180.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <section class="note">
+      <div id="letter">–</div>
+      <div id="name" class="muted">Standart akort</div>
+    </section>
+    <div class="gauge" aria-hidden="true">
+      <div class="track"><div class="center"></div><div id="needle" hidden></div></div>
+    </div>
+    <section class="advice">
+      <div id="title" role="status">Bir tel çal</div>
+      <div id="detail" class="muted"></div>
+    </section>
+    <section class="picker">
+      <div id="strings"></div>
+      <button id="auto" type="button" disabled>Teli otomatik buluyor</button>
+    </section>
+  </main>
+  <div id="welcome">
+    <h1>Gitar Akort</h1>
+    <p>Bir tel çal, seni doğru notaya yönlendireyim. Bunun için mikrofonu dinlemem gerekiyor; ses telefonundan dışarı çıkmaz.</p>
+    <button id="start" type="button">Başla</button>
+    <p id="error" role="alert"></p>
+  </div>
+</body>
+</html>
